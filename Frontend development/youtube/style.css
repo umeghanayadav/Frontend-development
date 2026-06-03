@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f9f9f9;
+}
+
+header {
+  height: 60px;
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: red;
+}
+
+.search {
+  display: flex;
+  width: 50%;
+}
+
+.search input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.search button {
+  padding: 10px 20px;
+  border: none;
+  background: #eee;
+  cursor: pointer;
+}
+
+.container {
+  display: flex;
+}
+
+aside {
+  width: 220px;
+  background: white;
+  height: calc(100vh - 60px);
+  padding: 20px;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.05);
+}
+
+aside ul {
+  list-style: none;
+}
+
+aside li {
+  padding: 12px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+aside li:hover {
+  background: #f0f0f0;
+}
+
+main {
+  flex: 1;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.video-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.video-card img {
+  width: 100%;
+  display: block;
+}
+
+.video-card h4 {
+  padding: 10px;
+}
+
+.video-card p {
+  padding: 0 10px 15px;
+  color: gray;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  aside {
+    display: none;
+  }
+
+  .search {
+    width: 70%;
+  }
+}
